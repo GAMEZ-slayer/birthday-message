@@ -1,0 +1,79 @@
+.container 
+{
+    margin-right:auto;
+    margin-left:auto;
+    text-align:center;
+    justify-content:center;
+    margin-top: 190px;
+    margin-bottom: auto;
+}
+h1, h2, p, a{
+    font-family:Arial, Helvetica, sans-serif;
+}
+.container h1{
+    color:rgb(154, 7, 7);
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 34px;
+}
+.container h2{
+    font-size: 48px;
+    color:darkmagenta;
+    text-decoration: wavy;
+    font-style: italic;
+}
+body{
+    background-color:coral;
+}
+.button{
+    text-align: center;
+    justify-content: center;
+    margin-right: 41px;
+}
+a{
+    font-size: 35px;
+    background-color:darkslategray;
+    margin-left: 50px;
+    text-decoration: none;
+    font-size: 36px;
+    border-radius: 10%;
+    border-color: black;
+    color:darkturquoise;
+}
+.message{
+    text-align: center;
+    justify-content: center;
+    margin-top: 135px;
+}
+.message h2{
+    font-size: 48px;
+    color:darkmagenta;
+    text-decoration: wavy;
+    font-style: italic;
+}
+.message p{
+    font-size: 24px;
+    color:cornsilk;
+}
+.media{
+    text-align: center;
+    justify-content: center;
+}
+.video{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    margin-left: 50px;
+}
+.view{
+    text-align: center;
+}
+img{
+    max-width: 100%;
+    margin: 20px;
+}
+.images{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    justify-content: space-evenly;
+}
